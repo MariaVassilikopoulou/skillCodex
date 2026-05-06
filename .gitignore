@@ -1,0 +1,8 @@
+.DS_Store
+transactions/
+
+backend/**/bin/
+backend/**/obj/
+
+frontend/ghostbill-ui/node_modules/
+frontend/ghostbill-ui/dist/
